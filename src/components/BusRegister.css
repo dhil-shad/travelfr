@@ -1,0 +1,114 @@
+/* BusRegister.css */
+/* Base Styles (Desktop) */
+.bus-reg-wrapper {
+    background-color: #f5f5f5;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+@media (min-width: 992px) {
+    .bus-reg-wrapper {
+        height: 100vh;
+        overflow: hidden;
+    }
+}
+
+.bus-reg-card {
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, .175) !important;
+    border: none !important;
+    border-radius: 1rem !important;
+    overflow: hidden;
+}
+
+.bus-reg-brand {
+    background-color: #D32F2F;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    padding: 2rem;
+    height: 100%;
+}
+
+.bus-reg-form-section {
+    background-color: white;
+    padding: 2rem;
+    padding-top: 1.5rem;
+}
+
+.bus-reg-title {
+    font-weight: bold;
+    margin-bottom: 0.25rem;
+    color: #D32F2F;
+    text-align: center;
+}
+
+.bus-reg-input {
+    border-radius: 50px !important;
+    background-color: #f8f9fa !important;
+    border: none !important;
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+    height: 38px !important;
+    /* Slightly smaller inputs */
+}
+
+.bus-reg-btn {
+    width: 100%;
+    border-radius: 50px !important;
+    font-weight: bold !important;
+    padding-top: 0.4rem !important;
+    padding-bottom: 0.4rem !important;
+    background-color: #D32F2F !important;
+    border: none !important;
+    margin-top: 0.5rem;
+}
+
+/* Responsiveness */
+@media (max-width: 991px) {
+    .bus-reg-wrapper {
+        overflow-x: hidden;
+        /* Vertical Centering */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .bus-reg-card {
+        width: 100%;
+    }
+
+    .bus-reg-card .row {
+        flex-direction: column;
+    }
+
+    .bus-reg-brand {
+        display: none !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .bus-reg-wrapper {
+        padding: 10px;
+        padding-top: 1.5rem;
+        /* Vertical Centering */
+        justify-content: center;
+        align-items: center;
+    }
+
+    .bus-reg-form-section {
+        padding: 1.5rem;
+    }
+
+    .bus-reg-brand {
+        padding: 2rem;
+        display: none;
+    }
+}

@@ -1,0 +1,129 @@
+/* BusPanel.css */
+/* Base (Desktop) */
+.panel-wrapper {
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.panel-header {
+    background-color: white;
+    border-bottom: 1px solid #dee2e6;
+    box-shadow: 0 .125rem .25rem rgba(0, 0, 0, .075);
+    margin-bottom: 1.5rem;
+}
+
+.panel-header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.panel-title {
+    font-weight: bold;
+    margin-bottom: 0;
+    color: #212529;
+    font-size: 1.5rem;
+}
+
+.panel-controls {
+    display: flex;
+    gap: 10px;
+}
+
+.tabs-container {
+    background-color: #f8f9fa;
+    border-radius: 50px;
+    padding: 4px;
+    display: inline-flex;
+    border: 1px solid #dee2e6;
+    justify-content: center;
+}
+
+.tab-btn {
+    border-radius: 50px !important;
+    padding-left: 1.5rem !important;
+    padding-right: 1.5rem !important;
+    font-weight: bold !important;
+    border: none !important;
+    white-space: nowrap;
+}
+
+.tab-btn-active {
+    background-color: #0d6efd !important;
+    color: white !important;
+    box-shadow: 0 .125rem .25rem rgba(0, 0, 0, .075) !important;
+}
+
+.routes-card {
+    border: none !important;
+    box-shadow: 0 .125rem .25rem rgba(0, 0, 0, .075) !important;
+    border-radius: 1rem !important;
+    overflow: hidden;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+    .panel-wrapper {
+        overflow-x: hidden;
+        /* Force vertical Layout with Centering Capability */
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* Center the main content container */
+    .panel-wrapper>.container {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .panel-header-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .panel-controls {
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .panel-title {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+}
+
+@media (max-width: 576px) {
+    .tabs-container {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        border-radius: 15px;
+    }
+
+    .tab-btn {
+        width: 100%;
+        border-radius: 10px !important;
+        margin-bottom: 2px;
+        font-size: 0.9rem;
+    }
+
+    .panel-title {
+        font-size: 1.2rem;
+    }
+
+    .routes-card .table-responsive {
+        border: 0;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+}

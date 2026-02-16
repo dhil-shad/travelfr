@@ -1,0 +1,118 @@
+/* AddRoutes.css */
+/* Base (Desktop) */
+.add-route-wrapper {
+    background-color: #D32F2F;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.ar-header {
+    background-color: white;
+    box-shadow: 0 .125rem .25rem rgba(0, 0, 0, .075);
+    padding: 1rem 1.5rem;
+    margin-bottom: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ar-brand {
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    font-size: 1.25rem;
+}
+
+.ar-brand-icon {
+    background: #D32F2F;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+.ar-card {
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, .3) !important;
+    border: none !important;
+    border-radius: 1rem !important;
+    padding: 2rem;
+    max-width: 800px;
+    width: 95%;
+    margin: 0 auto;
+}
+
+.ar-input-group-text {
+    background-color: #f8f9fa !important;
+    border: none !important;
+}
+
+.ar-input {
+    background-color: #f8f9fa !important;
+    border: none !important;
+}
+
+.ar-via-box {
+    background-color: #fff3cd;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    border: 1px solid #ffecb5;
+    word-wrap: break-word;
+}
+
+.ar-save-btn {
+    width: 100%;
+    border-radius: 50px !important;
+    font-weight: bold !important;
+    padding: 0.75rem !important;
+    font-size: 1.25rem !important;
+    border: none !important;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+    .add-route-wrapper {
+        min-height: 100vh;
+        /* Ensure vertical centering logic for tablet/mobile */
+    }
+
+    .add-route-wrapper>.container {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 576px) {
+    .add-route-wrapper {
+        overflow-x: hidden;
+    }
+
+    .ar-header {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+        padding: 1rem;
+    }
+
+    .ar-brand {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .ar-card {
+        padding: 1.5rem;
+        width: 100%;
+        border-radius: 0 !important;
+        /* Allow card to be centered or full height depending on content */
+        margin-top: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    .ar-save-btn {
+        font-size: 1rem !important;
+    }
+}

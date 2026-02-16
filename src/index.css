@@ -1,0 +1,73 @@
+html{
+  scroll-behavior: smooth;
+}
+
+:root{
+  --brand-red: #D32F2F;
+}
+
+body { margin: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f5f5f5; }
+.auth-container {
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: white;
+  width: 900px;
+  height: 550px;
+  display: flex;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.logo-section {
+  background-color: var(--brand-red); 
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.logo-text { font-family: cursive; font-size: 3rem; margin-top: 10px; }
+
+.form-section {
+  width: 50%;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.form-title { color: var(--brand-red); font-size: 2rem; margin-bottom: 30px; text-align: center; font-weight: bold; }
+
+.input-group { margin-bottom: 15px; }
+.input-label { display: block; margin-bottom: 5px; color: #333; font-weight: 500; }
+.custom-input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 25px; 
+  border: 1px solid #ddd;
+  background-color: #f9dcdc; 
+  outline: none;
+}
+
+.action-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: var(--brand-red);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.switch-text { text-align: center; margin-top: 15px; font-size: 0.9rem; }
+.link { color: var(--brand-red); cursor: pointer; font-weight: bold; }

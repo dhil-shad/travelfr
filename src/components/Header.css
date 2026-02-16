@@ -1,0 +1,195 @@
+/* Header.css */
+.custom-navbar {
+    background: var(--brand-red);
+    box-shadow: 0 16px 30px rgba(15, 23, 42, 0.18);
+    width: 100%;
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.brand-wrapper {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    letter-spacing: -0.03em;
+}
+
+.brand-logo-wrapper {
+    margin-right: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* box-shadow: 0 10px 20px rgba(0, 0, 0, 0.18); */
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.brand-logo {
+    height: 55px;
+    width: 55px;
+    display: block;
+    object-fit: contain;
+    filter: drop-shadow(0 4px 8px rgba(255, 253, 253, 0.50));
+}
+
+.brand-text {
+    font-weight: 700;
+    font-size: 1.4rem;
+    color: #111111;
+}
+
+.brand-wrapper:hover .brand-logo-wrapper {
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 18px 35px rgba(211, 47, 47, 0.55);
+}
+
+.nav-link-custom {
+    position: relative;
+    color: rgba(255, 255, 255, 0.92) !important;
+    font-weight: 500;
+    margin: 0 0.8rem;
+    font-size: 0.96rem;
+    transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.nav-link-custom::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0;
+    height: 2px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.9);
+    transition: width 0.22s ease;
+}
+
+.nav-link-custom:hover {
+    color: #ffffff !important;
+    transform: translateY(-1px);
+}
+
+.nav-link-custom:hover::after {
+    width: 100%;
+}
+
+.header-auth-btn {
+    border-radius: 10px;
+    padding: 0.45rem 1.4rem !important;
+    font-size: 0.9rem !important;
+}
+
+.header-action-btn {
+    position: relative;
+    background: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    padding-left: 1.6rem !important;
+    padding-right: 1.6rem !important;
+    border-radius: 999px !important;
+    color: var(--brand-red) !important;
+    font-weight: 600 !important;
+    font-size: 0.9rem !important;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.18);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.header-action-btn:hover {
+    transform: translateY(-1px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    filter: brightness(1.05);
+}
+
+.header-ghost-btn {
+    background: #e13131 !important;
+    border-color: rgba(255, 255, 255, 0.8) !important;
+    color: #fbf2f2 !important;
+}
+
+.header-ghost-btn:hover {
+    background: rgba(255, 255, 255, 0.95) !important;
+    color: #000000 !important;
+}
+
+.logout-btn {
+    border-radius: 999px !important;
+    padding-left: 1.4rem !important;
+    padding-right: 1.4rem !important;
+    font-weight: 600 !important;
+    font-size: 0.9rem !important;
+}
+
+.user-badge {
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.92);
+    font-size: 0.9rem;
+    font-family:cursive;
+}
+
+.header-controls {
+    display: flex;
+    align-items: center;
+}
+
+.header-search-icon {
+    cursor: pointer;
+    transition: transform 0.2s ease, color 0.2s ease, opacity 0.2s ease;
+}
+
+.header-search-icon:hover {
+    transform: translateY(-1px) scale(1.05);
+    opacity: 0.9;
+}
+
+/* Modal Styles */
+.search-modal-title {
+    font-weight: 700;
+}
+
+.modal-input-group-text {
+    background-color: #f8fafc !important;
+    border: none !important;
+}
+
+.modal-input {
+    background-color: #f8fafc !important;
+    border: none !important;
+    padding: 0.75rem !important;
+    font-size: 0.95rem !important;
+}
+
+.modal-search-btn {
+    background: var(--brand-red) !important;
+    border: none !important;
+    border-radius: 999px !important;
+    padding: 0.75rem !important;
+    font-weight: 700 !important;
+    width: 100%;
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.18);
+}
+
+/* Responsiveness */
+@media (max-width: 991px) {
+    .navbar-collapse {
+        margin-top: 1rem;
+        text-align: center;
+        background-color: var(--brand-red);
+        padding: 1rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.16);
+        border-radius: 0 0 18px 18px;
+        box-shadow: 0 14px 30px rgba(0, 0, 0, 0.18);
+    }
+
+    .nav-link-custom {
+        margin: 0.5rem 0;
+        display: block;
+    }
+
+    .header-controls {
+        justify-content: center;
+        margin-top: 1rem;
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+    }
+}

@@ -1,0 +1,126 @@
+/* BusTickets.css */
+/* Base (Desktop) */
+.tickets-wrapper {
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.tickets-header {
+    background-color: white;
+    border-bottom: 1px solid #dee2e6;
+    box-shadow: 0 .125rem .25rem rgba(0, 0, 0, .075);
+    margin-bottom: 1.5rem;
+    position: sticky;
+    top: 0;
+    z-index: 1020;
+}
+
+.tickets-header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-left-section {
+    display: flex;
+    align-items: center;
+}
+
+.ticket-card {
+    border: none !important;
+    box-shadow: 0 .125rem .25rem rgba(0, 0, 0, .075) !important;
+    border-radius: 1rem !important;
+    margin-bottom: 1.5rem;
+}
+
+.scanner-box {
+    background-color: #212529;
+    border-radius: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+    height: 200px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+.ticket-input {
+    background-color: #f8f9fa !important;
+    border: none !important;
+    box-shadow: 0 .125rem .25rem rgba(0, 0, 0, .075) !important;
+}
+
+.search-arrow-btn {
+    border-radius: 50% !important;
+    box-shadow: 0 .125rem .25rem rgba(0, 0, 0, .075) !important;
+}
+
+.earnings-badge {
+    background-color: #198754;
+    color: white;
+    padding: 0.5rem 1.5rem;
+    border-radius: 50px;
+    box-shadow: 0 .125rem .25rem rgba(0, 0, 0, .075);
+    text-align: right;
+    white-space: nowrap;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+    .tickets-wrapper {
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* Vertical Center for Tablet/Mobile */
+    .tickets-wrapper>.container {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 576px) {
+    .tickets-wrapper {
+        overflow-x: hidden;
+    }
+
+    .tickets-header-content {
+        flex-direction: column;
+        align-items: center !important;
+        gap: 15px;
+    }
+
+    .header-left-section {
+        justify-content: center;
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .earnings-badge {
+        width: 100%;
+        text-align: center;
+        margin-top: 5px;
+    }
+
+    .d-flex.gap-3 {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .bg-light.border-0.py-2.shadow-sm {
+        width: 100%;
+    }
+
+    button[type="submit"] {
+        width: 100%;
+    }
+}
